@@ -44,4 +44,5 @@ as_arc=create_node(arica,sanpedro)
 
 all_entities=list(onto.search(type=onto.Entity))
 mp_arc.ArcVector=[1/len(all_entities),1/len(all_entities)]
+
 print(mp_arc.ArcVector)
